@@ -1,0 +1,31 @@
+:root {
+  color-scheme: dark;
+  --font-family: 'IBM Plex Mono', monospace;
+  --text-size: 18px;
+  --display-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --page-padding: 10px;
+  --content-padding: 40px;
+  --section-gap: 50px;
+  --card-gap: 20px;
+  --gallery-gap: 10px;
+  --background-color: #000028;
+  --background-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --display-color: #db00ff;
+  --accent-color: #ff0070;
+  --highlight-text-color: #000028;
+  --section-title-color: #ff0070;
+  --decoration-color: #ff0070;
+  --hover-border-color: rgb(255 0 112 / 0.4);
+  --recording-display: flex;
+}
+
+@media (width >= 768px) {
+  :root {
+    --display-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --page-padding: 20px;
+    --content-padding: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
